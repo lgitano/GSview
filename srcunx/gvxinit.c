@@ -71,10 +71,10 @@ lang_t lang[11] = {
 {IDM_LANGEN, "en", "English", "English"},
 {IDM_LANGCT, "ct", "Catalan", "Catalan"},
 {IDM_LANGDE, "de", "Deutsch", "German"},
-{IDM_LANGFR, "fr", "Français", "French"},
+{IDM_LANGFR, "fr", "FranÃ§ais", "French"},
 {IDM_LANGGR, "gr", "Ellenika", "Greek"},
 {IDM_LANGIT, "it", "Italian", "Italian"},
-{IDM_LANGES, "es", "Español", "Spanish"},
+{IDM_LANGES, "es", "EspaÃ±ol", "Spanish"},
 {IDM_LANGNL, "nl", "Nederlands", "Dutch"},
 {IDM_LANGRU, "ru", "Russian", "Russian"},
 {IDM_LANGSE, "se", "Svenska", "Swedish"},
@@ -1016,7 +1016,7 @@ int get_language(void)
 
     language_value = IDM_LANGEN;
 
-    window=gtk_window_new(GTK_WINDOW_DIALOG);
+    window=gtk_window_new(GTK_WINDOW_TOPLEVEL);
     gtk_signal_connect(GTK_OBJECT(window), "delete-event",
 	GTK_SIGNAL_FUNC(modal_delete), &rc);
     gtk_window_set_title(GTK_WINDOW(window), get_string(IDS_AASELECTLANGUAGE));
