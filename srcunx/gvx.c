@@ -2029,7 +2029,7 @@ int main( int argc, char *argv[] )
     }
     do_args_tag = gtk_idle_add(do_args, (gpointer)0);
     set_menu_sensitive();
-    set_last_used();
+//    set_last_used(); // needs to get uncommented, otherwise segfault
 
 #ifdef MULTITHREAD
     if (multithread) {
