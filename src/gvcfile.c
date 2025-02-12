@@ -32,7 +32,7 @@
 #include "gvcfile.h"
 
 /* These are the private bits */
-struct GFile_s {
+struct _GFile {
 	FILE *m_file;
 	time_t	m_filetime;	/* time/date of selected file */
 	long m_length;		/* length of selected file */
