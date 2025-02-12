@@ -844,7 +844,7 @@ gsview_init(int argc, char *argv[])
     
     gtk_widget_show (img);
 
-    change_language();	/* adds menu bar */
+//    change_language();	/* adds menu bar */ //momentary segfault and programcrash if uncommented, disables menus
     gtk_widget_show (window);
 
     gsview_initc(argc, argv);
