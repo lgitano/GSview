@@ -53,7 +53,7 @@
 #endif
 
 
-typedef struct GFile_s GFile;
+typedef struct _GFile GFile;
 
 /* for gfile_open nOpenFlags */
 enum OpenFlags {gfile_modeRead = 0x0000, gfile_modeWrite = 0x0001,
