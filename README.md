@@ -53,6 +53,8 @@ HIGH PRIORITY:
 
 - have to disable menus in srcunx/gvxinit.c:847 by uncommenting //change_language();	/* adds menu bar */ -> otherwise segfault at startup. Alas: no menu gets displayed 	<- worst bug!
 
+- uncomment  set_last_used(); in srcunx/gvx.c:2032 otherwise segfault
+
 - when opening file via normal file open button -> program crash, segfault	<- 2nd worst bug
 
 - check in src for handling newer ghostscript releases, versions until 9.22 see to work fine with GSview.  
