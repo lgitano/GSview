@@ -7,7 +7,7 @@ Version 4.9. from 2007 was the last version released with a Unix/ X11 client, th
 
 Let's give this another try and give this excellent program a new breeze :)
 
-
+----
 
 INSTALL:
 
@@ -23,7 +23,7 @@ sed 's|GSVIEW_ROOT=/usr/local|GSVIEW_ROOT=/usr|' srcunx/unx.mak > Makefile  <- o
 
 make && make install
 
-
+----
 
 
 CHANGELOG Feb 2025:
@@ -44,7 +44,7 @@ CHANGELOG Feb 2025:
 
 First successful compilation against gtk+-2.0 program basically runs after a few fixes (s. below). Program can open a file supplied by the commandline, scale it up/down in the viewport and even print it via lpr. Fileinfornation works, all the buttons, even the errormessage console pops up. 
 
-
+----
 
 
 *** BUGS 12.02.25 ***
@@ -61,7 +61,7 @@ HIGH PRIORITY:
 
 LOWER PRIORITY:
 
-- change the configure / make routine to something more Unix-like, or maybe something more destined towords cross-compilation (cmake)?
+- change the configure / make routine to something more Unix-like, or maybe something more destined towards cross-compilation (cmake)?
 
 - get rid of the -DGTK_ENABLE_BROKEN switch in Makefiles PFLAGS needed to get over the compilation errors related to the GTK_TEXT section in srcunx/gvxdlg.c:1253. That function seemed to got obolete in gtk2 in the ealy 2000's, needs to get replaced by something similar in gtk2.
 
