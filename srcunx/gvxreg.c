@@ -98,7 +98,7 @@ int nag_dialog(void)
     char buf[MAXSTR];
     int rc = 0;
 
-    window=gtk_window_new(GTK_WINDOW_DIALOG);
+    window=gtk_window_new(GTK_WINDOW_TOPLEVEL);
 
     gtk_window_set_title(GTK_WINDOW(window), get_string(IDS_AAGSVIEWREG));
     gtk_signal_connect(GTK_OBJECT(window), "delete-event",
@@ -178,7 +178,7 @@ int reg_dialog(void)
     GtkWidget *button_help = NULL;
     int rc = 0;
 
-    window=gtk_window_new(GTK_WINDOW_DIALOG);
+    window=gtk_window_new(GTK_WINDOW_TOPLEVEL);
 
     gtk_window_set_title(GTK_WINDOW(window), get_string(IDS_AAGSVIEWREG));
     gtk_signal_connect(GTK_OBJECT(window), "delete-event",
