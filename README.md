@@ -7,6 +7,8 @@ Version 4.9. from 2007 was the last version released with a Unix/ X11 client, th
 
 Let's give this another try and give this excellent program a new breeze :)
 
+
+
 INSTALL:
 
 Make sure to have latest gtk2.0 and glib2.0 headers on board (Debian/ Ubuntu: sudo apt install libgtk2.0-dev libglib2.0-dev)
@@ -20,6 +22,9 @@ sed -i s/netscape/[browser]/ srcunx/gvxreg.c	<- replace [browser] with your curr
 sed 's|GSVIEW_ROOT=/usr/local|GSVIEW_ROOT=/usr|' srcunx/unx.mak > Makefile  <- or add a different directory for the built
 
 make && make install
+
+
+
 
 CHANGELOG Feb 2025:
 
@@ -38,6 +43,9 @@ CHANGELOG Feb 2025:
 ==> compiles successfully.
 
 First successful compilation against gtk+-2.0 program basically runs after a few fixes (s. below). Program can open a file supplied by the commandline, scale it up/down in the viewport and even print it via lpr. Fileinfornation works, all the buttons, even the errormessage console pops up. 
+
+
+
 
 *** BUGS 12.02.25 ***
 
