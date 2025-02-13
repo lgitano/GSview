@@ -191,7 +191,7 @@ BOOL pstoedit_dialog(void)
     int index;
     int i;
 
-    window=gtk_window_new(GTK_WINDOW_TOPLEVEL);
+    window=gtk_window_new(GTK_WINDOW_DIALOG);
     gtk_widget_set_usize(GTK_WIDGET(window), 480, 400);
 
     gtk_window_set_title(GTK_WINDOW(window), "PS to Edit");
