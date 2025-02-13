@@ -715,7 +715,7 @@ gsview_init(int argc, char *argv[])
     }
 #endif
 
-    window = gtk_window_new(GTK_WINDOW_TOPLEVEL);
+    window = gtk_window_new(GTK_WINDOW_DIALOG);
     gtk_signal_connect(GTK_OBJECT (window), "destroy", 
 			GTK_SIGNAL_FUNC (quit_gsview), NULL);
 
@@ -844,7 +844,7 @@ gsview_init(int argc, char *argv[])
     
     gtk_widget_show (img);
 
-//    change_language();	/* adds menu bar */ //momentary segfault and programcrash if uncommented, disables menus
+    change_language();	/* adds menu bar */ //momentary segfault and programcrash if uncommented, disables menus
     gtk_widget_show (window);
 
     gsview_initc(argc, argv);
@@ -1016,7 +1016,7 @@ int get_language(void)
 
     language_value = IDM_LANGEN;
 
-    window=gtk_window_new(GTK_WINDOW_TOPLEVEL);
+    window=gtk_window_new(GTK_WINDOW_DIALOG);
     gtk_signal_connect(GTK_OBJECT(window), "delete-event",
 	GTK_SIGNAL_FUNC(modal_delete), &rc);
     gtk_window_set_title(GTK_WINDOW(window), get_string(IDS_AASELECTLANGUAGE));
