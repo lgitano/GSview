@@ -1,4 +1,4 @@
-<img width="1460" height="897" alt="Screenshot from 2026-12-29 14-03-48" src="https://github.com/user-attachments/assets/89f93f14-3a5a-472a-ad63-ab52b19f9631" />
+<img width="1444" height="883" alt="Screenshot from 2026-12-29 14-02-51" src="https://github.com/user-attachments/assets/7ecff097-85aa-414e-8ca0-485a2de140a4" />
 
 # GSview (GTK+ 2.0 Port)
 
