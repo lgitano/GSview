@@ -30,7 +30,7 @@ sudo apt update && sudo apt install libgtk2.0-dev libglib2.0-dev
 Clone the repository, configure your preferred web browser for help/registration links, and compile:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/lgitano/GSview
 cd GSview
 
 # Replace 'firefox' with your preferred browser
